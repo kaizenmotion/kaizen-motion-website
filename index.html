@@ -2234,6 +2234,133 @@ section[id],#experience{scroll-margin-top:100px}
  section[id],#experience{scroll-margin-top:80px}
 }
 </style>
+<style id="km-v21-visual-refinement">
+/* V21 — editorial rhythm, emphasis and refinement. Existing images & interactions retained. */
+:root{--km21-paper:#f7f5f0;--km21-deep:#132e2d;--km21-teal:#087d80}
+body{overflow-wrap:break-word}
+.container{width:min(1240px,88%)}
+section[id],#experience{scroll-margin-top:100px}
+nav .nav-links{gap:clamp(18px,2.6vw,36px)}
+nav .nav-links a{white-space:nowrap}
+nav .nav-cta{color:var(--teal-dark);border-color:var(--teal-dark)}
+/* The private studio: a generous, edge-aligned actual photograph. */
+.km20-studio{padding:clamp(64px,7vw,112px) 0;background:var(--km21-paper)}
+.km20-studio-grid{width:min(1440px,92%);grid-template-columns:minmax(0,1.18fr) minmax(0,.82fr);gap:clamp(34px,6vw,96px);align-items:center}
+.km20-studio-image{aspect-ratio:5/6;max-height:760px;min-width:0;background:#101415}
+.km20-studio-image img{object-fit:cover;object-position:50% 50%}
+.km20-studio-copy{max-width:535px;min-width:0}
+.km20-studio h2{font-size:clamp(39px,4.1vw,66px);line-height:1.06;letter-spacing:-.04em;text-wrap:balance}
+.km20-studio-copy>p{font-size:16px;line-height:1.75}
+.km20-privacy{margin:24px 0;display:grid;grid-template-columns:1fr 1fr;column-gap:18px}
+.km20-privacy li{padding:15px 0;font-size:14px;color:#313b38}
+.km20-privacy li::before{content:"";display:inline-block;width:12px;height:1px;background:var(--teal-dark);margin:0 9px 4px 0}
+.km20-studio-copy .km20-emphasis{font-size:clamp(22px,2vw,27px);margin:24px 0 20px;line-height:1.35}
+/* Goals: centered editorial headline followed by a wide, orderly capabilities grid. */
+.v18-intro{padding:clamp(65px,7vw,105px) 0;background:#ebe9e2}
+.v18-intro-grid{display:block}
+.v18-intro-grid>div:first-child{text-align:center}
+.v18-intro h2{font-size:clamp(43px,5.2vw,76px);line-height:1.05;margin:17px auto 24px;max-width:100%;text-wrap:balance}
+.v18-intro h2 em{color:var(--teal-dark);font-weight:400}
+.v18-intro-copy>p{text-align:center;max-width:620px;margin:0 auto 44px;font-size:16px;line-height:1.8}
+.v18-needs{grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid var(--hairline);border-left:1px solid var(--hairline)}
+.v18-need,.v18-need:nth-child(odd),.v18-need:nth-child(even){display:flex;align-items:center;min-height:94px;padding:18px 22px;border-left:0;border-right:1px solid var(--hairline);border-bottom:1px solid var(--hairline);font-size:clamp(17px,1.65vw,23px);line-height:1.3;background:transparent}
+/* Coaching: alternate the layout, then scan the three principles. */
+.km20-approach{padding:clamp(68px,7vw,108px) 0;background:#111817}
+.km20-approach-grid{grid-template-columns:minmax(0,1.06fr) minmax(0,.94fr);gap:clamp(35px,6vw,96px);align-items:center}
+.km20-coaching-image{order:-1;height:auto;aspect-ratio:5/4;max-height:540px;background:#0b1010}
+.km20-coaching-image img{object-fit:contain}
+.km20-approach h2{font-size:clamp(40px,4.4vw,67px);line-height:1.06}
+.km20-method{margin-top:42px;border-top:1px solid #ffffff38}
+.km20-method article{padding:25px 28px 0 0}
+.km20-method article+article{padding-left:28px}
+.km20-method h3{font-size:clamp(24px,2.4vw,32px);margin-bottom:12px;color:#f6f3eb}
+.km20-method p{font-size:14px;max-width:340px;line-height:1.7}
+/* Reviews: keep all four existing reviews, eliminate excessive fixed card height. */
+.km-reviews{padding:clamp(66px,7vw,100px) 0;background:var(--km21-paper)}
+.km-reviews-header{grid-template-columns: minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(24px,5vw,70px);margin-bottom:38px;align-items:end}
+.km-reviews-header h2{font-size:clamp(40px,4.4vw,64px);line-height:1.05;margin-top:15px}
+.km-review{padding:30px 34px 28px 0;min-height:0}
+.km-review:nth-child(even){padding-left:34px}
+.km-review-stars{margin-bottom:14px}
+.km-review blockquote{font-size:clamp(21px,1.9vw,27px);line-height:1.42;margin-bottom:23px}
+.km-review-disclaimer{margin-top:20px}
+/* A distinctive, understated offer panel rather than a typical promotional banner. */
+.trial-section{background:#e9e6de!important;padding:clamp(54px,6vw,90px) 0!important}
+.trial-grid{background:var(--km21-deep);color:#f7f5f0;width:min(1240px,88%);padding:clamp(30px,5vw,70px);border:1px solid #355754;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(30px,6vw,86px);align-items:center!important}
+.trial-grid .section-label{color:#a1d7d0}
+.trial-grid h2{font-size:clamp(39px,4.2vw,64px)!important;line-height:1.05!important;margin-top:15px;color:#f7f5f0}
+.km20-trial-price{font-size:clamp(60px,7vw,100px);color:#b0e3dc;margin:23px 0 4px;line-height:.98}
+.km20-trial-price span{display:block;color:#e2efeb;font-size:15px;margin-top:10px}
+.km20-trial-terms{color:#c6d5d0;font-size:12px;line-height:1.6}
+.trial-copy p{font-size:17px;color:#f0f2ec;line-height:1.7;max-width:470px}
+.km20-trial-steps{color:#d4e0da;line-height:1.65;margin-bottom:28px}
+.trial-copy .button{background:#f4f0e7;border-color:#f4f0e7;color:#122c2b;min-height:54px;text-align:center;gap:12px}
+.trial-copy .button:hover{background:#d2ebe3;border-color:#d2ebe3;color:#122c2b}
+/* Pricing: restrained and readable across devices; clear row hierarchy. */
+.pricing{padding:clamp(66px,7vw,100px) 0!important}
+.pricing-head{margin-bottom:32px!important;max-width:720px!important}
+.pricing-menu{border-top:1px solid var(--ink)!important}
+.pricing-row{grid-template-columns:minmax(0,1fr) auto;gap:24px;align-items:center;padding:25px 0!important}
+.pricing-row-trial{background:#e8ede7!important;padding:24px 20px!important}
+.pricing-row .pricing-name{font-size:clamp(22px,2.3vw,32px)!important;line-height:1.2}
+.pricing-row .pricing-detail{font-size:12px!important;letter-spacing:0!important;color:#5e6661!important;line-height:1.55}
+.pricing-row .pricing-amount,.pricing-row-trial .pricing-amount{font-size:clamp(29px,3vw,42px)!important;line-height:1.05;letter-spacing:-.035em!important}
+.pricing-row-trial .pricing-name,.pricing-row-trial .pricing-amount{color:#076a6b!important}
+.km20-faq{padding:clamp(65px,7vw,102px) 0;background:#ebe9e2}
+.enquiry-section{padding:clamp(65px,7vw,102px) 0}
+.enquiry-grid{grid-template-columns:minmax(0,.86fr) minmax(0,1.14fr);gap:clamp(30px,6vw,90px)}
+.enquiry-form .form-row{grid-template-columns:repeat(2,minmax(0,1fr))}
+.enquiry-form .field{min-width:0}
+.enquiry-form input:not([type=checkbox]),.enquiry-form select{min-width:0}
+.contact{background:#142e2c!important;padding:clamp(65px,7vw,105px) 0!important}
+.contact h2{font-size:clamp(43px,6vw,80px)!important}
+.contact .section-label{color:#b0e3dc;opacity:1}
+.contact p{color:#e0e9e5}
+.contact .button-white{background:#f7f5f0!important;color:#142e2c!important;border-color:#f7f5f0!important}
+.contact .button-white:hover{background:#d2ebe3!important;border-color:#d2ebe3!important}
+a:focus-visible,summary:focus-visible,button:focus-visible{outline:2px solid #07868a;outline-offset:4px}
+@media(max-width:1050px) and (min-width:851px){
+ .km20-studio-grid{gap:40px}
+ .km20-privacy{grid-template-columns:1fr}
+ .km20-privacy li{padding:9px 0}
+ .v18-need,.v18-need:nth-child(odd),.v18-need:nth-child(even){padding:16px}
+}
+@media(max-width:850px){
+ .container{width:86%}
+ section[id],#experience{scroll-margin-top:80px}
+ .km20-studio-grid,.km20-approach-grid,.km-reviews-header,.trial-grid,.enquiry-grid{grid-template-columns:minmax(0,1fr);gap:30px}
+ .km20-studio-grid{width:86%}
+ .km20-studio-image{aspect-ratio:5/4;max-height:none;order:2}
+ .km20-studio-copy{order:1;max-width:none}
+ .km20-studio h2,.km20-approach h2{font-size:clamp(36px,8.6vw,56px)}
+ .v18-intro h2{font-size:clamp(36px,8.6vw,57px)}
+ .v18-intro-copy>p{margin-bottom:30px}
+ .v18-needs{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .v18-need,.v18-need:nth-child(odd),.v18-need:nth-child(even){font-size:19px;padding:16px;min-height:74px}
+ .km20-coaching-image{order:0;aspect-ratio:5/4;max-height:410px}
+ .km20-method{grid-template-columns:1fr;margin-top:25px}
+ .km20-method article,.km20-method article+article{padding:22px 0;border-left:0}
+ .km20-method h3{font-size:25px}
+ .km-review,.km-review:nth-child(even){padding:25px 0}
+ .km-reviews-header{gap:15px;margin-bottom:25px}
+ .km-review blockquote{font-size:23px}
+ .trial-grid{width:88%;padding:30px}
+ .trial-copy .button{width:100%}
+ .pricing-row{gap:14px;padding:22px 0!important}
+ .pricing-row-trial{padding:22px 12px!important}
+ .pricing-row .pricing-detail{font-size:11px!important}
+ .pricing-row .pricing-amount,.pricing-row-trial .pricing-amount{font-size:29px!important}
+ .enquiry-form .form-row{grid-template-columns:1fr;gap:0}
+}
+@media(max-width:380px){
+ .km20-privacy{grid-template-columns:1fr}
+ .v18-need,.v18-need:nth-child(odd),.v18-need:nth-child(even){font-size:17px;padding:12px}
+ .pricing-row{gap:10px}
+ .pricing-row .pricing-name{font-size:20px!important}
+ .pricing-row .pricing-amount,.pricing-row-trial .pricing-amount{font-size:25px!important}
+ .trial-grid{padding:23px}
+}
+</style>
 </head>
 
 
@@ -2283,7 +2410,7 @@ section[id],#experience{scroll-margin-top:100px}
     <div class="container v18-intro-grid">
       <div>
         <div class="section-label">Whatever Brings You Here</div>
-        <h2>Different goals.<br>Different starting points.</h2>
+        <h2>Different goals.<br><em>Different starting points.</em></h2>
       </div>
       <div class="v18-intro-copy">
         <p>Whether you're starting out, returning after time away or looking to take your training further, we'll meet you where you are and build from there.</p>
@@ -2312,9 +2439,9 @@ section[id],#experience{scroll-margin-top:100px}
         <div class="km20-coaching-image"><img class="site-photo" src="kaizen-training.jpg" alt="Personal coaching at Kaizen Motion" loading="lazy"></div>
       </div>
       <div class="km20-method" id="experience">
-        <article><h3>Understand your starting point.</h3><p>We listen to your goals, experience, preferences and circumstances before planning your training.</p></article>
+        <article><h3>Understand.</h3><p>We listen to your goals, experience, preferences and circumstances before planning your training.</p></article>
         <article><h3>Train with purpose.</h3><p>Use the right combination of strength, movement, conditioning and recovery for your needs.</p></article>
-        <article><h3>Build lasting progress.</h3><p>Adapt your training as your strength, confidence and goals change.</p></article>
+        <article><h3>Evolve.</h3><p>Adapt your training as your strength, confidence and goals change.</p></article>
       </div>
     </div>
   </section>
@@ -2451,7 +2578,7 @@ section[id],#experience{scroll-margin-top:100px}
   <section class="contact" id="contact">
     <div class="container contact-inner">
       <div class="section-label">Kaizen Motion</div>
-      <h2>BETTER, CONTINUOUSLY.</h2>
+      <h2>Better, continuously.</h2>
       <p>Tell us where you want to go. We'll start with where you are and take it from there.</p>
       <a href="https://wa.me/6581612469?text=Hi%20Kaizen%20Motion%2C%20I'd%20like%20to%20book%20a%20consultation%20and%20find%20out%20more." target="_blank" class="button button-white">WHATSAPP KAIZEN MOTION</a>
       <p class="contact-small">Private personal training · By appointment · Orchard</p>
