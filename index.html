@@ -2176,17 +2176,75 @@ nav{height:88px;padding:0 5.2%;background:rgba(247,245,240,.94);border-bottom:1p
 #trial,#studio{scroll-margin-top:100px}
 @media(max-width:850px){.km-hero-v19{min-height:85vh;padding:120px 7% 110px;justify-content:center}.km-hero-v19::before{background:linear-gradient(90deg,rgba(10,15,15,.88),rgba(10,15,15,.62))}.km-hero-v19 h1{font-size:clamp(40px,9.5vw,72px)}.km-hero-v19 .hero-buttons{flex-direction:column;align-items:flex-start;gap:22px}.km-hero-v19 .hero-buttons .button{width:auto;max-width:100%}.km-hero-v19 .editorial-link{align-self:flex-start}.km-hero-signature{padding:20px 3%;font-size:9px;letter-spacing:.08em}#trial,#studio{scroll-margin-top:80px}}
 </style>
+<style id="km-v20-homepage">
+/* V20 — a shorter journey, led by the private studio experience. */
+.km20-studio,.km20-approach,.km20-faq{padding:100px 0}
+.km20-studio{background:var(--paper)}
+.km20-studio-grid,.km20-approach-grid,.km20-faq-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(40px,7vw,100px);align-items:center}
+.km20-studio-image{aspect-ratio:4/5;overflow:hidden;background:#101415}
+.km20-studio-image img,.km20-coaching-image img{display:block;width:100%;height:100%;object-fit:cover}
+.km20-studio h2,.km20-approach h2,.km20-faq h2{font:400 clamp(40px,4.5vw,68px)/1.04 var(--display);letter-spacing:-.04em;margin:20px 0 26px}
+.km20-studio h2 em,.km20-approach h2 em{font-weight:400;color:var(--teal-luxe)}
+.km20-studio-copy>p,.km20-approach-copy>p{font-size:17px;line-height:1.8;color:var(--muted);max-width:570px}
+.km20-privacy{list-style:none;margin:25px 0;padding:0;border-top:1px solid var(--hairline)}
+.km20-privacy li{border-bottom:1px solid var(--hairline);padding:12px 0;font-size:15px}
+.km20-studio-copy .km20-emphasis{font-family:var(--display);font-size:23px;color:var(--ink);margin:24px 0}
+.km20-approach{background:#101415;color:#f7f5f0}
+.km20-approach .section-label{color:#a1d7d0}
+.km20-approach h2 em{color:#a1d7d0}
+.km20-approach-copy>p{color:#c7ccca}
+.km20-coaching-image{height:clamp(310px,34vw,480px);overflow:hidden}
+.km20-coaching-image img{object-position:center}
+.km20-method{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin-top:50px;border-top:1px solid #ffffff33}
+.km20-method article{padding:27px 28px 0 0}
+.km20-method article+article{border-left:1px solid #ffffff33;padding-left:28px}
+.km20-method h3{font:400 25px/1.2 var(--display);margin-bottom:12px}
+.km20-method p{font-size:14px;color:#c7ccca;line-height:1.75}
+.km20-trial-price{font:400 clamp(46px,5vw,70px)/1.15 var(--display);letter-spacing:-.04em;margin-top:22px;color:var(--teal-luxe)}
+.km20-trial-price span{font:400 15px/1.5 var(--sans);letter-spacing:0;color:var(--muted)}
+.km20-trial-terms{font-size:12px;color:var(--muted);margin-top:13px}
+.km20-trial-steps{padding:0 0 0 22px;margin:0 0 28px;color:var(--muted);font-size:15px;line-height:1.7}
+.km20-trial-steps li{padding:7px 0}
+.km20-faq{background:#eeece6}
+.km20-faq-grid{grid-template-columns:minmax(0,.7fr) minmax(0,1.3fr);align-items:start}
+.km20-questions{border-top:1px solid var(--hairline)}
+.km20-questions details{border-bottom:1px solid var(--hairline)}
+.km20-questions summary{font-size:16px;cursor:pointer;font-weight:600;list-style:none;padding:20px 28px 20px 0;position:relative}
+.km20-questions summary::-webkit-details-marker{display:none}
+.km20-questions summary::after{content:"+";position:absolute;right:0;font-size:20px;color:var(--teal-dark);line-height:1}
+.km20-questions details[open] summary::after{content:"−"}
+.km20-questions details p{padding:0 20px 20px 0;color:var(--muted);font-size:15px;line-height:1.75}
+.km20-location{margin-top:35px;border-top:1px solid var(--hairline);padding-top:24px}
+.km20-location strong{display:block;margin:10px 0;font-size:16px}
+.km20-location p{font-size:14px!important;line-height:1.8!important;margin-bottom:15px!important}
+.v18-intro,.km-reviews,.enquiry-section{padding:100px 0}
+.trial-section,.pricing{padding-top:100px!important;padding-bottom:100px!important}
+.contact{padding-top:100px!important;padding-bottom:100px!important}
+section[id],#experience{scroll-margin-top:100px}
+@media(max-width:850px){
+ .km20-studio,.km20-approach,.km20-faq,.v18-intro,.km-reviews,.enquiry-section{padding:70px 0}
+ .km20-studio-grid,.km20-approach-grid,.km20-faq-grid{grid-template-columns:minmax(0,1fr);gap:32px}
+ .km20-studio-image{aspect-ratio:5/4;order:2}
+ .km20-studio-copy{order:1}
+ .km20-studio h2,.km20-approach h2,.km20-faq h2{font-size:clamp(36px,9vw,54px);margin-top:15px}
+ .km20-coaching-image{height:340px}
+ .km20-method{grid-template-columns:1fr;margin-top:30px}
+ .km20-method article,.km20-method article+article{padding:22px 0;border-left:0;border-bottom:1px solid #ffffff33}
+ .trial-section,.pricing,.contact{padding-top:70px!important;padding-bottom:70px!important}
+ section[id],#experience{scroll-margin-top:80px}
+}
+</style>
 </head>
 
 
-<body>
+<body id="top">
   <nav>
     <a href="#" class="nav-brand">KAIZEN <span>MOTION</span></a>
     <div class="nav-links">
-      <a href="#difference">Why Kaizen</a>
       <a href="#studio">Studio</a>
+      <a href="#difference">Our Approach</a>
       <a href="#reviews">Reviews</a>
-      <a href="#enquire">Enquire</a>
+      <a href="#pricing">Pricing</a>
       <a href="#enquire" class="nav-cta">ENQUIRE NOW</a>
     </div>
   </nav>
@@ -2207,6 +2265,20 @@ nav{height:88px;padding:0 5.2%;background:rgba(247,245,240,.94);border-bottom:1p
     <div class="km-hero-signature"><span>One Trainer.</span><span>One Client.</span><span>One Space.</span></div>
   </section>
 
+  <section class="km20-studio" id="studio" aria-labelledby="studio-heading">
+    <div class="container km20-studio-grid">
+      <div class="km20-studio-image"><img class="site-photo" src="kaizen-studio-detail.jpg" alt="Inside the private Kaizen Motion training studio in Orchard" loading="lazy"></div>
+      <div class="km20-studio-copy">
+        <div class="section-label">The Private Experience</div>
+        <h2 id="studio-heading">Not just a private trainer.<br><em>A private studio.</em></h2>
+        <p>From the moment you arrive to the moment you leave, the entire training space is reserved for your session.</p>
+        <ul class="km20-privacy"><li>No sharing equipment.</li><li>No waiting for machines.</li><li>No unfamiliar faces.</li><li>No distractions.</li></ul>
+        <p class="km20-emphasis">Just you, your trainer and your progress.</p>
+        <a class="editorial-link" href="#trial">Experience private training <span aria-hidden="true">→</span></a>
+      </div>
+    </div>
+  </section>
+
   <section class="v18-intro" aria-label="What Kaizen Motion can help with">
     <div class="container v18-intro-grid">
       <div>
@@ -2214,7 +2286,7 @@ nav{height:88px;padding:0 5.2%;background:rgba(247,245,240,.94);border-bottom:1p
         <h2>Different goals.<br>Different starting points.</h2>
       </div>
       <div class="v18-intro-copy">
-        <p>You don't need to fit into a category before you come to Kaizen. Whether you want to change how you look, how you move, how you perform or simply how you feel, we begin by understanding what matters to you.</p>
+        <p>Whether you're starting out, returning after time away or looking to take your training further, we'll meet you where you are and build from there.</p>
         <div class="v18-needs">
           <div class="v18-need">Strength &amp; muscle</div>
           <div class="v18-need">Fat loss &amp; body composition</div>
@@ -2229,81 +2301,21 @@ nav{height:88px;padding:0 5.2%;background:rgba(247,245,240,.94);border-bottom:1p
     </div>
   </section>
 
-  <section class="coaching-image-section">
-    <div class="container coaching-editorial">
-      <div class="coaching-image">
-        <img class="site-photo" src="kaizen-training.jpg" alt="Private personal training at Kaizen Motion">
-        <div class="editorial-caption light">02 / TRAIN WITHOUT THE AUDIENCE</div>
-      </div>
-      <div class="coaching-copy">
-        <div class="section-label">Private By Design</div>
-        <h2>Train without the audience.</h2>
-        <p>Not everyone enjoys a conventional gym. You shouldn't have to feel watched, compare yourself to anyone else or know what you're doing before you walk through the door.</p>
-        <div class="privacy-lines"><span>No crowds.</span><span>No waiting.</span><span>No sharing.</span><span>No judgement.</span></div>
-        <p class="privacy-finish">Just the space and attention to focus on yourself.</p>
-      </div>
-    </div>
-  </section>
-
-  <section class="v18-integrated">
-    <div class="container v18-integrated-grid">
-      <div>
-        <div class="section-label">The Whole Picture</div>
-        <h2>More than the workout.</h2>
-      </div>
-      <div class="v18-integrated-copy">
-        <p>Your goals don't exist in isolation. How you move affects how you train. How you train affects how you recover. And what you need today may not be what you need six months from now.</p>
-        <p>At Kaizen, these aren't separate products or separate conversations. We draw from the right tools at the right time and shape the approach around the person in front of us.</p>
-        <strong>One person. One approach. Built around you.</strong>
-        <div class="v18-tools"><span>Strength</span><span>Conditioning</span><span>Movement</span><span>Mobility</span><span>Recovery</span><span>Sports Release</span></div>
-      </div>
-    </div>
-  </section>
-
-  <section class="v15-difference" id="difference">
+  <section class="km20-approach" id="difference" aria-labelledby="approach-heading">
     <div class="container">
-      <div class="v15-difference-head">
-        <div class="section-label">Why Kaizen</div>
-        <h2>Personal should mean personal.</h2>
+      <div class="km20-approach-grid">
+        <div class="km20-approach-copy">
+          <div class="section-label">The Kaizen Approach</div>
+          <h2 id="approach-heading">Better movement.<br>Better strength.<br><em>Better, continuously.</em></h2>
+          <p>We consider your goals, training history, movement and recovery together. Your programme evolves as you do, so progress is always personal.</p>
+        </div>
+        <div class="km20-coaching-image"><img class="site-photo" src="kaizen-training.jpg" alt="Personal coaching at Kaizen Motion" loading="lazy"></div>
       </div>
-      <div class="v15-usp-grid">
-        <div class="v15-usp"><div class="value-number">01 / YOURS</div><h3>Built around you.</h3><p>Your goals, history, experience and circumstances come first. We don't start with a standard programme and add your name to it.</p></div>
-        <div class="v15-usp"><div class="value-number">02 / COMPLETE</div><h3>More than the workout.</h3><p>Training, movement and recovery are considered together, so the approach reflects what you actually need rather than a single method.</p></div>
-        <div class="v15-usp"><div class="value-number">03 / ADAPTIVE</div><h3>Built to evolve.</h3><p>Your body, goals and circumstances change. We learn what works for you and your training changes with you.</p></div>
+      <div class="km20-method" id="experience">
+        <article><h3>Understand your starting point.</h3><p>We listen to your goals, experience, preferences and circumstances before planning your training.</p></article>
+        <article><h3>Train with purpose.</h3><p>Use the right combination of strength, movement, conditioning and recovery for your needs.</p></article>
+        <article><h3>Build lasting progress.</h3><p>Adapt your training as your strength, confidence and goals change.</p></article>
       </div>
-    </div>
-  </section>
-
-  <section class="v15-statement">
-    <div class="container v15-statement-inner">
-      <div class="section-label">The Kaizen Approach</div>
-      <h2>We don’t have a type of client.<br><span>We have an approach to every client.</span></h2>
-      <p>Whether you're here to get stronger, change your body composition, move better, return after injury, train through pregnancy or simply feel better in your body, we start with you and build from there.</p>
-    </div>
-  </section>
-
-  <section class="v18-philosophy">
-    <div class="container v18-philosophy-inner">
-      <div class="section-label">Better, Continuously.</div>
-      <h2>Progress doesn't need to be dramatic. It needs to continue.</h2>
-      <p>Kaizen is the idea of continuous improvement. In training, that means no extremes and no generic end point — just a considered process that keeps evolving with you. <em>Better movement. Better strength. Better capacity. Better, continuously.</em></p>
-    </div>
-  </section>
-
-
-
-  <section class="km-experience" id="experience" aria-labelledby="km-experience-heading">
-    <div class="container">
-      <div class="km-experience-top">
-        <div><div class="section-label">Your Experience</div><h2 id="km-experience-heading">Considered from the first conversation.</h2></div>
-        <p class="km-experience-lead">No crowded gym floor. No one-size-fits-all programme. Just a private setting and a thoughtful approach that begins with understanding you.</p>
-      </div>
-      <div class="km-experience-steps">
-        <article class="km-experience-step"><span class="km-experience-num">01 / CONNECT</span><h3>We start by listening.</h3><p>Tell us what you want to achieve, what you've tried and what matters to you. We take the time to understand your goals, preferences and starting point.</p></article>
-        <article class="km-experience-step"><span class="km-experience-num">02 / BEGIN</span><h3>Training on your terms.</h3><p>Experience a quieter, more personal way to train. Your sessions are shaped around your ability, comfort and goals, with guidance at every step.</p></article>
-        <article class="km-experience-step"><span class="km-experience-num">03 / EVOLVE</span><h3>Progress that stays personal.</h3><p>As your strength, confidence and needs change, your training can change with you. The focus is sustainable progress, not a fixed formula.</p></article>
-      </div>
-      <div class="km-experience-bottom"><p>A more intentional way to make fitness part of your life.</p><a href="#trial">EXPLORE YOUR FIRST SESSIONS →</a></div>
     </div>
   </section>
 
@@ -2341,11 +2353,12 @@ nav{height:88px;padding:0 5.2%;background:rgba(247,245,240,.94);border-bottom:1p
 
   <section class="trial-section" id="trial">
     <div class="container trial-grid">
-      <div><div class="section-label">Your First Visit</div><h2>Experience Kaizen.</h2></div>
+      <div><div class="section-label">Get Started</div><h2>Experience Kaizen.</h2><div class="km20-trial-price">S$300 <span> / 3 private sessions</span></div><p class="km20-trial-terms">First-time clients · Valid for 30 days</p></div>
       <div class="trial-copy">
-        <p>Your first session is an introduction to the way we work. Experience the studio, talk us through what you want to achieve and begin with an approach shaped around you.</p>
-        <p class="trial-small">Three private training sessions for S$300. Available to first-time clients, valid for 30 days.</p>
-        <a class="editorial-link" href="https://wa.me/6581612469?text=Hi%20Kaizen%20Motion%2C%20I%27d%20like%20to%20find%20out%20about%20a%20trial%20session." target="_blank">ENQUIRE ABOUT A TRIAL <span>→</span></a>
+        <p>Discover what a more personal way to train feels like before deciding how you'd like to continue.</p>
+        <ol class="km20-trial-steps"><li>Share your goals in an initial conversation.</li><li>Experience personalised coaching in your own private studio.</li><li>Discuss the right next steps for your training.</li></ol>
+        
+        <a class="button" href="https://wa.me/6581612469?text=Hi%20Kaizen%20Motion%2C%20I%27d%20like%20to%20find%20out%20about%20a%20trial%20session." target="_blank">ENQUIRE ABOUT A TRIAL <span>→</span></a>
       </div>
     </div>
   </section>
@@ -2362,21 +2375,18 @@ nav{height:88px;padding:0 5.2%;background:rgba(247,245,240,.94);border-bottom:1p
     </div>
   </section>
 
-  <section class="studio" id="studio">
-    <div class="container studio-grid">
-      <div class="studio-photo">
-        <img class="site-photo" src="kaizen-studio-detail.jpg" alt="Kaizen Motion private training studio in Orchard">
-        <div class="editorial-caption light">03 / THE STUDIO</div>
-      </div>
-      <div class="studio-copy">
-        <div class="section-label">The Studio</div>
-        <h2>Your space to train.</h2>
-        <p>Purpose-built for focused personal training in the heart of Orchard.</p>
-        <div class="location"><div class="location-label">Find Us</div><strong>Kaizen Motion</strong><span>United House<br>20 Kramat Lane #01-03<br>Singapore 228773</span><div class="v15-location-note">Near Somerset MRT · By appointment</div></div>
+  <section class="km20-faq" id="faq" aria-labelledby="faq-heading">
+    <div class="container km20-faq-grid">
+      <div><div class="section-label">Before You Begin</div><h2 id="faq-heading">Good to know.</h2></div>
+      <div class="km20-questions">
+        <details><summary>Will I share the studio with other clients?</summary><p>No. Your private one-to-one session is reserved for you and your trainer.</p></details>
+        <details><summary>Do I need any gym experience?</summary><p>No. We adapt the sessions to your starting point, whether you're new to training or experienced.</p></details>
+        <details><summary>How do I book my first session?</summary><p>Send us an enquiry or message us on WhatsApp. We'll discuss your goals and arrange a suitable starting point.</p></details>
+        <details><summary>What does the introductory trial include?</summary><p>Three private personal training sessions for S$300, available to first-time clients and valid for 30 days.</p></details>
+        <details><summary>Where is the studio?</summary><p>United House, 20 Kramat Lane #01-03, Singapore 228773, near Somerset MRT. Visits are by appointment.</p></details>
       </div>
     </div>
   </section>
-
 
   <section class="enquiry-section" id="enquire" aria-labelledby="enquiry-heading">
     <div class="container enquiry-grid">
@@ -2384,6 +2394,7 @@ nav{height:88px;padding:0 5.2%;background:rgba(247,245,240,.94);border-bottom:1p
         <div class="section-label">Start A Conversation</div>
         <h2 id="enquiry-heading">Tell us what you're working towards.</h2>
         <p>Interested in private personal training? Leave your details and a little about your goals. We'll get in touch to explore the right starting point for you.</p>
+        <div class="km20-location"><div class="section-label">Visit Us</div><strong>Kaizen Motion · United House</strong><p>20 Kramat Lane #01-03<br>Singapore 228773<br>Near Somerset MRT · By appointment</p><a class="editorial-link" href="https://www.google.com/maps/search/?api=1&amp;query=20+Kramat+Lane+United+House+Singapore+228773" target="_blank" rel="noopener">Get directions <span aria-hidden="true">→</span></a></div>
       </div>
       <form class="enquiry-form" id="kaizen-lead-form" target="kaizen-lead-response" action="https://movemembers.com/api/leads/t_3b9e9616d23e4c648237?token=hmcYf7kGB7ETjHLpTbEdZNSEip4BKYBW" method="POST">
         <div class="form-row">
