@@ -1,5 +1,3 @@
-
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -2158,6 +2156,26 @@ nav{height:88px;padding:0 5.2%;background:rgba(247,245,240,.94);border-bottom:1p
 
 </style>
 
+<style id="km-v19-hero">
+.km-hero-v19{position:relative;isolation:isolate;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:0;min-height:90vh;padding:160px 8% 145px;background:#101415;color:#faf9f6;overflow:hidden}
+.km-hero-v19 .hero-image{position:absolute;inset:0;z-index:-2;width:100%;height:100%!important;min-height:0!important;aspect-ratio:auto;margin:0}
+.km-hero-v19 .hero-image .site-photo{width:100%;height:100%;object-fit:cover;object-position:center 42%;filter:none;transform:none}
+.km-hero-v19::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(10,15,15,.93) 0%,rgba(10,15,15,.78) 40%,rgba(10,15,15,.22) 100%)}
+.km-hero-v19 .hero-content{max-width:760px;width:100%}
+.km-hero-v19 .section-label{color:#9dd6d1;margin-bottom:25px;line-height:1.8}
+.km-hero-v19 h1{font-size:clamp(52px,6.3vw,100px);line-height:1.02;letter-spacing:-.045em;margin-bottom:28px;color:#faf9f6;text-wrap:initial}
+.km-hero-v19 h1 span{color:#a1d7d0}
+.km-hero-v19 .hero-lead{font-family:var(--sans);font-size:clamp(16px,1.4vw,20px);line-height:1.7;color:#e3e8e6;max-width:530px;margin-bottom:32px}
+.km-hero-v19 .hero-buttons{display:flex;flex-direction:row;align-items:center;gap:25px;flex-wrap:wrap}
+.km-hero-v19 .button{background:#087d80;border-color:#087d80;color:white;text-transform:uppercase;min-height:54px}
+.km-hero-v19 .button:hover{background:#096568;border-color:#096568}
+.km-hero-v19 .editorial-link{color:#fff;border-color:#fff;text-transform:uppercase;margin:0;align-self:center}
+.km-hero-v19 a:focus-visible{outline:2px solid #a1d7d0;outline-offset:5px}
+.km-hero-signature{position:absolute;bottom:0;left:0;width:100%;display:grid;grid-template-columns:repeat(3,1fr);background:rgba(10,15,15,.75);border-top:1px solid rgba(255,255,255,.2);padding:24px 6%;text-align:center;font-size:11px;letter-spacing:.18em;text-transform:uppercase}
+.km-hero-signature span+span{border-left:1px solid rgba(255,255,255,.2)}
+#trial,#studio{scroll-margin-top:100px}
+@media(max-width:850px){.km-hero-v19{min-height:85vh;padding:120px 7% 110px;justify-content:center}.km-hero-v19::before{background:linear-gradient(90deg,rgba(10,15,15,.88),rgba(10,15,15,.62))}.km-hero-v19 h1{font-size:clamp(40px,9.5vw,72px)}.km-hero-v19 .hero-buttons{flex-direction:column;align-items:flex-start;gap:22px}.km-hero-v19 .hero-buttons .button{width:auto;max-width:100%}.km-hero-v19 .editorial-link{align-self:flex-start}.km-hero-signature{padding:20px 3%;font-size:9px;letter-spacing:.08em}#trial,#studio{scroll-margin-top:80px}}
+</style>
 </head>
 
 
@@ -2173,21 +2191,20 @@ nav{height:88px;padding:0 5.2%;background:rgba(247,245,240,.94);border-bottom:1p
     </div>
   </nav>
 
-  <section class="hero">
+  <section class="hero km-hero-v19" aria-labelledby="hero-heading">
+    <div class="hero-image">
+      <img class="site-photo" src="kaizen-hero.jpg" alt="Kaizen Motion private personal training studio in Orchard, Singapore" fetchpriority="high">
+    </div>
     <div class="hero-content">
-      <div class="section-label">Private Personal Training · Orchard</div>
-      <h1>YOUR TRAINING.<br><span>BUILT AROUND YOU.</span></h1>
-      <p class="hero-lead">Private personal training that considers the whole picture — <strong>your goals, your body, how you move and what you need to keep progressing.</strong></p>
-      <div class="hero-proof">COMPLETELY PERSONAL <i>·</i> PRIVATE BY DESIGN <i>·</i> BUILT TO EVOLVE</div>
+      <div class="section-label">Private Personal Training · Orchard, Singapore</div>
+      <h1 id="hero-heading">Personal Training.<br><span>Truly Personal.</span></h1>
+      <p class="hero-lead">An entire studio dedicated to you. Expert coaching, complete privacy and purposeful training built around your life.</p>
       <div class="hero-buttons">
-        <a href="#enquire" class="button">ENQUIRE ABOUT TRAINING</a>
-        <a href="#trial" class="editorial-link">START WITH A TRIAL <span>→</span></a>
+        <a href="#trial" class="button">Experience Kaizen Motion</a>
+        <a href="#studio" class="editorial-link">Discover Our Studio <span aria-hidden="true">→</span></a>
       </div>
     </div>
-    <div class="hero-image">
-      <img class="site-photo" src="kaizen-hero.jpg" alt="Kaizen Motion private personal training studio in Orchard, Singapore">
-      <div class="editorial-caption light">01 / KAIZEN MOTION · ORCHARD</div>
-    </div>
+    <div class="km-hero-signature"><span>One Trainer.</span><span>One Client.</span><span>One Space.</span></div>
   </section>
 
   <section class="v18-intro" aria-label="What Kaizen Motion can help with">
